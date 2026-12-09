@@ -1,0 +1,3 @@
+samples/*.csv
+__pycache__/
+*.pyc
